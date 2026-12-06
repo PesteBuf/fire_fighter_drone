@@ -1,0 +1,41 @@
+[0.717s] Invoking command in '/home/tomas/ros2_ws/src/firefighter_sim': PYTHONPATH=/home/tomas/ros2_ws/src/firefighter_sim/build/firefighter_sim/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tomas/ros2_ws/src/firefighter_sim/install/firefighter_sim/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base build/firefighter_sim build --build-base /home/tomas/ros2_ws/src/firefighter_sim/build/firefighter_sim/build install --record /home/tomas/ros2_ws/src/firefighter_sim/build/firefighter_sim/install.log --install-scripts $base/lib/firefighter_sim --single-version-externally-managed install_data
+[0.874s] running egg_info
+[0.874s] creating build/firefighter_sim/firefighter_sim.egg-info
+[0.884s] writing build/firefighter_sim/firefighter_sim.egg-info/PKG-INFO
+[0.885s] writing dependency_links to build/firefighter_sim/firefighter_sim.egg-info/dependency_links.txt
+[0.885s] writing requirements to build/firefighter_sim/firefighter_sim.egg-info/requires.txt
+[0.885s] writing top-level names to build/firefighter_sim/firefighter_sim.egg-info/top_level.txt
+[0.885s] writing manifest file 'build/firefighter_sim/firefighter_sim.egg-info/SOURCES.txt'
+[0.905s] reading manifest file 'build/firefighter_sim/firefighter_sim.egg-info/SOURCES.txt'
+[0.905s] writing manifest file 'build/firefighter_sim/firefighter_sim.egg-info/SOURCES.txt'
+[0.905s] running build
+[0.906s] running build_py
+[0.906s] creating /home/tomas/ros2_ws/src/firefighter_sim/build/firefighter_sim/build
+[0.906s] creating /home/tomas/ros2_ws/src/firefighter_sim/build/firefighter_sim/build/lib
+[0.907s] creating /home/tomas/ros2_ws/src/firefighter_sim/build/firefighter_sim/build/lib/firefighter_sim
+[0.907s] copying firefighter_sim/firefighter_mission.py -> /home/tomas/ros2_ws/src/firefighter_sim/build/firefighter_sim/build/lib/firefighter_sim
+[0.907s] copying firefighter_sim/__init__.py -> /home/tomas/ros2_ws/src/firefighter_sim/build/firefighter_sim/build/lib/firefighter_sim
+[0.907s] copying firefighter_sim/forest_markers.py -> /home/tomas/ros2_ws/src/firefighter_sim/build/firefighter_sim/build/lib/firefighter_sim
+[0.907s] copying firefighter_sim/fire_simulator.py -> /home/tomas/ros2_ws/src/firefighter_sim/build/firefighter_sim/build/lib/firefighter_sim
+[0.907s] running install
+[0.912s] running install_lib
+[0.923s] creating /home/tomas/ros2_ws/src/firefighter_sim/install/firefighter_sim/lib/python3.12/site-packages/firefighter_sim
+[0.924s] copying /home/tomas/ros2_ws/src/firefighter_sim/build/firefighter_sim/build/lib/firefighter_sim/firefighter_mission.py -> /home/tomas/ros2_ws/src/firefighter_sim/install/firefighter_sim/lib/python3.12/site-packages/firefighter_sim
+[0.924s] copying /home/tomas/ros2_ws/src/firefighter_sim/build/firefighter_sim/build/lib/firefighter_sim/__init__.py -> /home/tomas/ros2_ws/src/firefighter_sim/install/firefighter_sim/lib/python3.12/site-packages/firefighter_sim
+[0.924s] copying /home/tomas/ros2_ws/src/firefighter_sim/build/firefighter_sim/build/lib/firefighter_sim/forest_markers.py -> /home/tomas/ros2_ws/src/firefighter_sim/install/firefighter_sim/lib/python3.12/site-packages/firefighter_sim
+[0.924s] copying /home/tomas/ros2_ws/src/firefighter_sim/build/firefighter_sim/build/lib/firefighter_sim/fire_simulator.py -> /home/tomas/ros2_ws/src/firefighter_sim/install/firefighter_sim/lib/python3.12/site-packages/firefighter_sim
+[0.924s] byte-compiling /home/tomas/ros2_ws/src/firefighter_sim/install/firefighter_sim/lib/python3.12/site-packages/firefighter_sim/firefighter_mission.py to firefighter_mission.cpython-312.pyc
+[0.924s] byte-compiling /home/tomas/ros2_ws/src/firefighter_sim/install/firefighter_sim/lib/python3.12/site-packages/firefighter_sim/__init__.py to __init__.cpython-312.pyc
+[0.925s] byte-compiling /home/tomas/ros2_ws/src/firefighter_sim/install/firefighter_sim/lib/python3.12/site-packages/firefighter_sim/forest_markers.py to forest_markers.cpython-312.pyc
+[0.925s] byte-compiling /home/tomas/ros2_ws/src/firefighter_sim/install/firefighter_sim/lib/python3.12/site-packages/firefighter_sim/fire_simulator.py to fire_simulator.cpython-312.pyc
+[0.925s] running install_data
+[0.925s] creating /home/tomas/ros2_ws/src/firefighter_sim/install/firefighter_sim/share/ament_index
+[0.925s] creating /home/tomas/ros2_ws/src/firefighter_sim/install/firefighter_sim/share/ament_index/resource_index
+[0.925s] creating /home/tomas/ros2_ws/src/firefighter_sim/install/firefighter_sim/share/ament_index/resource_index/packages
+[0.925s] copying resource/firefighter_sim -> /home/tomas/ros2_ws/src/firefighter_sim/install/firefighter_sim/share/ament_index/resource_index/packages
+[0.925s] copying package.xml -> /home/tomas/ros2_ws/src/firefighter_sim/install/firefighter_sim/share/firefighter_sim
+[0.925s] running install_egg_info
+[0.939s] Copying build/firefighter_sim/firefighter_sim.egg-info to /home/tomas/ros2_ws/src/firefighter_sim/install/firefighter_sim/lib/python3.12/site-packages/firefighter_sim-0.0.0-py3.12.egg-info
+[0.939s] running install_scripts
+[1.018s] writing list of installed files to '/home/tomas/ros2_ws/src/firefighter_sim/build/firefighter_sim/install.log'
+[1.036s] Invoked command in '/home/tomas/ros2_ws/src/firefighter_sim' returned '0': PYTHONPATH=/home/tomas/ros2_ws/src/firefighter_sim/build/firefighter_sim/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tomas/ros2_ws/src/firefighter_sim/install/firefighter_sim/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base build/firefighter_sim build --build-base /home/tomas/ros2_ws/src/firefighter_sim/build/firefighter_sim/build install --record /home/tomas/ros2_ws/src/firefighter_sim/build/firefighter_sim/install.log --install-scripts $base/lib/firefighter_sim --single-version-externally-managed install_data
